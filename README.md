@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/mntk/faultgraft/actions/workflows/ci.yml"><img src="https://github.com/mntk/faultgraft/actions/workflows/ci.yml/badge.svg" alt="faultgraft ci"></a>
   <a href="https://github.com/mntk/synapse-OS/actions/workflows/rust-ci.yml"><img src="https://github.com/mntk/synapse-OS/actions/workflows/rust-ci.yml/badge.svg" alt="synapse-OS rust-ci"></a>
   <a href="https://github.com/mntk/slotforge/actions/workflows/ci.yml"><img src="https://github.com/mntk/slotforge/actions/workflows/ci.yml/badge.svg" alt="slotforge ci"></a>
   <a href="https://github.com/mntk/lendloop/actions/workflows/ci.yml"><img src="https://github.com/mntk/lendloop/actions/workflows/ci.yml/badge.svg" alt="lendloop ci"></a>
@@ -20,6 +21,7 @@ I build **local-first AI control planes**, **enforced domain boundaries**, and *
 
 | System | Scope &amp; Architecture | Stack | Artifacts | Stage |
 | --- | --- | --- | --- | --- |
+| **[faultgraft](https://github.com/mntk/faultgraft)** | Agentic engineering control plane for bounded debugging — typed proposal contracts, hypothesis budgets &amp; lineage, independent fresh-clone verification, human approval gates, fenced-lease durable orchestration, engineered memory with separate approval | Python (zero-dependency stdlib), SQLite | [Architecture](https://github.com/mntk/faultgraft/blob/main/docs/architecture.md) · [6 ADRs](https://github.com/mntk/faultgraft/tree/main/docs/adr) · [Evals](https://github.com/mntk/faultgraft/blob/main/docs/evaluation.md) | `v0.2.0-rc.2` — Working local control plane, 47 tests |
 | **[synapse-OS](https://github.com/mntk/synapse-OS)** | Personal intelligence &amp; bounded AI agent control plane — local-first, model-agnostic. Deny-by-default capability grants, deterministic human-gated task FSM, SHA-256 hash-chained audit log | Rust (Tokio, Axum, SQLx), SQLite / PostgreSQL | [Architecture](https://github.com/mntk/synapse-OS/blob/main/docs/ARCHITECTURE.md) · [Security](https://github.com/mntk/synapse-OS/blob/main/SECURITY.md) | `v0.1.0` — Architecture + executable M1 runtime slice |
 | **[slotforge](https://github.com/mntk/slotforge)** | Multi-tenant resource &amp; appointment booking platform — enforced Modular Monolith (`dependency-cruiser`), PostgreSQL 16 `FORCE RLS` + GiST exclusion, Async Outbox, OpenTelemetry, STRIDE &amp; ADRs | TypeScript, Fastify, React, PostgreSQL 16 | [C4 &amp; STRIDE](https://github.com/mntk/slotforge/blob/main/docs/architecture/security-threat-model.md) · [6 ADRs](https://github.com/mntk/slotforge/tree/main/docs/adr) | `v0.1.0` — Architecture showcase with integration proofs |
 | **[lendloop](https://github.com/mntk/lendloop)** | Neighborhood tool-lending board — server-enforced Convex RBAC, public data minimization, bidirectional HMAC-SHA256 n8n automations with replay protection &amp; idempotency | Next.js 15, TypeScript, Clerk, Convex, n8n | [Security Model](https://github.com/mntk/lendloop/blob/main/SECURITY.md) · [n8n Workflows](https://github.com/mntk/lendloop/tree/main/n8n/workflows) | `v0.1.0` — Complete app |
