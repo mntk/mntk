@@ -1,84 +1,80 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img">
-  <title>mntk — Swiss Architectural Spec Sheet (Light)</title>
-  <desc>Archival drafting paper and botanical moss spec-sheet header banner for mntk featuring its 2016 identicon emblem, editorial manifesto, and architectural telemetry index.</desc>
+  <title>mntk — Control-Plane Schematic (Light)</title>
+  <desc>Paper-white schematic banner for mntk: name plate on the left, control-plane wiring diagram (policy grant, bounded runtime, hash-chained audit) on the right.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#F7F6F2"/>
-      <stop offset="100%" stop-color="#EFECE4"/>
+      <stop offset="0%" stop-color="#F8F9FB"/>
+      <stop offset="100%" stop-color="#F0F3F6"/>
     </linearGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="12" cy="12" r="1" fill="#8C8F82" fill-opacity="0.26"/>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#E4E9EF" stroke-width="0.7"/>
     </pattern>
     <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#65A30D" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#65A30D" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
     </radialGradient>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#2563EB"/>
+    </marker>
   </defs>
 
-  <!-- Base & Dot Matrix -->
+  <!-- Base & blueprint grid -->
   <rect width="1200" height="300" rx="12" fill="url(#bg)"/>
-  <rect width="1200" height="300" rx="12" fill="url(#dots)"/>
-  <circle cx="870" cy="148" r="220" fill="url(#glow)"/>
-  <rect x="0.5" y="0.5" width="1199" height="299" rx="11.5" fill="none" stroke="#D6D3C8" stroke-width="1"/>
+  <rect width="1200" height="300" rx="12" fill="url(#grid)"/>
+  <circle cx="960" cy="150" r="230" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="11.5" fill="none" stroke="#DDE3EA" stroke-width="1"/>
 
-  <!-- Structural Swiss Hairlines -->
-  <line x1="0" y1="42" x2="1200" y2="42" stroke="#D6D3C8" stroke-width="1"/>
-  <line x1="0" y1="254" x2="1200" y2="254" stroke="#D6D3C8" stroke-width="1"/>
-  <line x1="778" y1="42" x2="778" y2="254" stroke="#D6D3C8" stroke-width="1"/>
+  <!-- Structural hairlines -->
+  <line x1="0" y1="42" x2="1200" y2="42" stroke="#DDE3EA" stroke-width="1"/>
+  <line x1="0" y1="254" x2="1200" y2="254" stroke="#DDE3EA" stroke-width="1"/>
+  <line x1="770" y1="42" x2="770" y2="254" stroke="#DDE3EA" stroke-width="1"/>
 
-  <!-- Top Telemetry Strip -->
-  <rect x="44" y="17" width="8" height="8" fill="#4D7C0F"/>
-  <text x="62" y="25" font-family="JetBrains Mono, Cascadia Code, Consolas, DejaVu Sans Mono, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#3F423B">SPEC // MNTK.GH</text>
-  <text x="806" y="25" font-family="JetBrains Mono, Cascadia Code, Consolas, DejaVu Sans Mono, monospace" font-size="11.5" letter-spacing="1.2" fill="#6F7368">EST. 2016  &#183;  ARCHITECTURAL SYSTEMS</text>
-  <text x="1156" y="25" text-anchor="end" font-family="JetBrains Mono, Cascadia Code, Consolas, DejaVu Sans Mono, monospace" font-size="11.5" font-weight="600" fill="#4D7C0F">REV 2026</text>
+  <!-- Top telemetry strip -->
+  <rect x="44" y="17" width="8" height="8" fill="#2563EB"/>
+  <text x="62" y="25" font-family="JetBrains Mono, SF Mono, Cascadia Code, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#55606E">SCHEMATIC // MNTK.GH</text>
+  <text x="794" y="25" font-family="JetBrains Mono, SF Mono, Cascadia Code, Consolas, monospace" font-size="11.5" letter-spacing="1.2" fill="#8B95A1">EST. 2016 &#183; SYSTEMS ARCHITECTURE</text>
+  <text x="1156" y="25" text-anchor="end" font-family="JetBrains Mono, SF Mono, Cascadia Code, Consolas, monospace" font-size="11.5" font-weight="600" fill="#2563EB">v2026.4</text>
 
-  <!-- Left Editorial Zone -->
-  <text x="44" y="128" font-family="Inter, Segoe UI, -apple-system, BlinkMacSystemFont, DejaVu Sans, sans-serif" font-size="68" font-weight="800" letter-spacing="-1.5" fill="#141512">mntk<tspan fill="#4D7C0F">.</tspan></text>
-  <text x="44" y="172" font-family="Inter, Segoe UI, -apple-system, BlinkMacSystemFont, DejaVu Sans, sans-serif" font-size="20" font-weight="500" fill="#3F423B">Local-first AI control planes, database-enforced invariants,</text>
-  <text x="44" y="201" font-family="Inter, Segoe UI, -apple-system, BlinkMacSystemFont, DejaVu Sans, sans-serif" font-size="20" font-weight="500" fill="#3F423B">and systems where boundaries are verified in CI.</text>
-  <text x="44" y="234" font-family="JetBrains Mono, Cascadia Code, Consolas, DejaVu Sans Mono, monospace" font-size="12.5" font-weight="600" letter-spacing="1.0" fill="#6F7368">[ RUST ]   [ TYPESCRIPT ]   [ POSTGRESQL ]   [ PYTHON ]   [ OTEL ]</text>
+  <!-- Left name plate -->
+  <text x="44" y="124" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="68" font-weight="800" letter-spacing="-1.5" fill="#11161D">mntk<tspan fill="#2563EB">_</tspan></text>
+  <text x="44" y="166" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="20" font-weight="500" fill="#3A4451">Local-first AI control planes, database-enforced invariants,</text>
+  <text x="44" y="195" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="20" font-weight="500" fill="#3A4451">and systems where every claim is verified in CI.</text>
+  <text x="44" y="232" font-family="JetBrains Mono, SF Mono, Cascadia Code, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="1.0" fill="#66707C">[ RUST ]   [ TYPESCRIPT ]   [ POSTGRES 16 ]   [ OTEL ]   [ SQLITE ]</text>
 
-  <!-- Right Spec Zone: 5x5 mntk 2016 Identicon Miniature (806..936, 83..213, cell=26) -->
-  <g stroke="#D6D3C8" stroke-width="1">
-    <rect x="806" y="83" width="130" height="130" fill="none"/>
-    <line x1="832" y1="83" x2="832" y2="213"/>
-    <line x1="858" y1="83" x2="858" y2="213"/>
-    <line x1="884" y1="83" x2="884" y2="213"/>
-    <line x1="910" y1="83" x2="910" y2="213"/>
-    <line x1="806" y1="109" x2="936" y2="109"/>
-    <line x1="806" y1="135" x2="936" y2="135"/>
-    <line x1="806" y1="161" x2="936" y2="161"/>
-    <line x1="806" y1="187" x2="936" y2="187"/>
+  <!-- Right: control-plane wiring diagram -->
+  <g font-family="JetBrains Mono, SF Mono, Cascadia Code, Consolas, monospace">
+    <!-- POLICY -->
+    <rect x="1002" y="58" width="150" height="50" rx="6" fill="#FFFFFF" stroke="#D5DBE3" stroke-width="1"/>
+    <rect x="1002" y="58" width="3" height="50" rx="1.5" fill="#2563EB"/>
+    <text x="1026" y="78" font-size="13" font-weight="700" letter-spacing="1.2" fill="#11161D">POLICY</text>
+    <text x="1026" y="97" font-size="10.5" letter-spacing="0.6" fill="#66707C">grants &#183; deny-by-default</text>
+
+    <!-- RUNTIME -->
+    <rect x="1002" y="128" width="150" height="50" rx="6" fill="#FFFFFF" stroke="#D5DBE3" stroke-width="1"/>
+    <rect x="1002" y="128" width="3" height="50" rx="1.5" fill="#2563EB"/>
+    <text x="1026" y="148" font-size="13" font-weight="700" letter-spacing="1.2" fill="#11161D">RUNTIME</text>
+    <text x="1026" y="167" font-size="10.5" letter-spacing="0.6" fill="#66707C">task FSM &#183; human-gated</text>
+
+    <!-- AUDIT -->
+    <rect x="1002" y="198" width="150" height="50" rx="6" fill="#FFFFFF" stroke="#D5DBE3" stroke-width="1"/>
+    <rect x="1002" y="198" width="3" height="50" rx="1.5" fill="#2563EB"/>
+    <text x="1026" y="218" font-size="13" font-weight="700" letter-spacing="1.2" fill="#11161D">AUDIT</text>
+    <text x="1026" y="237" font-size="10.5" letter-spacing="0.6" fill="#66707C">sha-256 hash chain</text>
+
+    <!-- connectors -->
+    <line x1="1077" y1="108" x2="1077" y2="124" stroke="#B6C0CC" stroke-width="1.2" marker-end="url(#arrow)"/>
+    <line x1="1077" y1="178" x2="1077" y2="194" stroke="#B6C0CC" stroke-width="1.2" marker-end="url(#arrow)"/>
   </g>
-  <g fill="#65A30D">
-    <rect x="834" y="111" width="22" height="22" rx="2"/>
-    <rect x="886" y="111" width="22" height="22" rx="2"/>
-    <rect x="808" y="137" width="22" height="22" rx="2"/>
-    <rect x="834" y="137" width="22" height="22" rx="2"/>
-    <rect x="886" y="137" width="22" height="22" rx="2"/>
-    <rect x="912" y="137" width="22" height="22" rx="2"/>
-    <rect x="808" y="163" width="22" height="22" rx="2"/>
-    <rect x="860" y="163" width="22" height="22" rx="2"/>
-    <rect x="912" y="163" width="22" height="22" rx="2"/>
-    <rect x="860" y="189" width="22" height="22" rx="2"/>
+
+  <!-- Right-zone annotations -->
+  <g font-family="JetBrains Mono, SF Mono, Cascadia Code, Consolas, monospace" font-size="10.5" letter-spacing="0.8" fill="#8B95A1">
+    <text x="908" y="86" text-anchor="end">scope in grant?</text>
+    <text x="908" y="156" text-anchor="end">approve : workspace</text>
+    <text x="908" y="226" text-anchor="end">verify_chain()</text>
   </g>
-  <!-- Center Core (2,2) -->
-  <rect x="860" y="137" width="22" height="22" rx="2" fill="#F7F6F2" stroke="#4D7C0F" stroke-width="2"/>
-  <rect x="868" y="145" width="6" height="6" fill="#141512"/>
-
-  <!-- 3-Row Hairline Telemetry Index -->
-  <text x="964" y="98" font-family="JetBrains Mono, Cascadia Code, Consolas, DejaVu Sans Mono, monospace" font-size="10.5" font-weight="700" fill="#4D7C0F">01 // AI</text>
-  <text x="964" y="116" font-family="JetBrains Mono, Cascadia Code, Consolas, DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#141512">CONTROL PLANES</text>
-  <line x1="964" y1="129" x2="1156" y2="129" stroke="#D6D3C8" stroke-width="1"/>
-
-  <text x="964" y="148" font-family="JetBrains Mono, Cascadia Code, Consolas, DejaVu Sans Mono, monospace" font-size="10.5" font-weight="700" fill="#B45309">02 // DATA</text>
-  <text x="964" y="166" font-family="JetBrains Mono, Cascadia Code, Consolas, DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#141512">FORCE RLS + GiST</text>
-  <line x1="964" y1="179" x2="1156" y2="179" stroke="#D6D3C8" stroke-width="1"/>
-
-  <text x="964" y="198" font-family="JetBrains Mono, Cascadia Code, Consolas, DejaVu Sans Mono, monospace" font-size="10.5" font-weight="700" fill="#6F7368">03 // OPS</text>
-  <text x="964" y="216" font-family="JetBrains Mono, Cascadia Code, Consolas, DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#141512">OUTBOX + HMAC DLQ</text>
-
-  <!-- Bottom Ruler Strip -->
-  <text x="44" y="281" font-family="JetBrains Mono, Cascadia Code, Consolas, DejaVu Sans Mono, monospace" font-size="11.5" letter-spacing="1.2" fill="#6F7368">LOCAL-FIRST  /  DETERMINISTIC STATE  /  ZERO-TRUST BOUNDARIES</text>
-  <text x="1156" y="281" text-anchor="end" font-family="JetBrains Mono, Cascadia Code, Consolas, DejaVu Sans Mono, monospace" font-size="12" font-weight="700" letter-spacing="1.0" fill="#4D7C0F">GITHUB.COM/MNTK</text>
+  <g font-family="JetBrains Mono, SF Mono, Cascadia Code, Consolas, monospace" font-size="10.5" fill="#B6C0CC">
+    <text x="908" y="104" text-anchor="end">--&gt;</text>
+    <text x="908" y="174" text-anchor="end">--&gt;</text>
+    <text x="908" y="244" text-anchor="end">--&gt;</text>
+  </g>
 </svg>

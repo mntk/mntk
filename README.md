@@ -8,15 +8,21 @@
   <sub>Systems Architecture · Local-First AI Control Planes · Security-by-Construction · Est. 2016</sub>
 </p>
 
-I build **local-first AI control planes**, **enforced domain boundaries**, and **security-by-construction backends** — favoring deterministic state, database-enforced invariants, and automated verification over black-box abstractions and shallow demos.
+<p align="center">
+  <a href="https://github.com/mntk/synapse-OS/actions/workflows/rust-ci.yml"><img src="https://github.com/mntk/synapse-OS/actions/workflows/rust-ci.yml/badge.svg" alt="synapse-OS rust-ci"></a>
+  <a href="https://github.com/mntk/slotforge/actions/workflows/ci.yml"><img src="https://github.com/mntk/slotforge/actions/workflows/ci.yml/badge.svg" alt="slotforge ci"></a>
+  <a href="https://github.com/mntk/lendloop/actions/workflows/ci.yml"><img src="https://github.com/mntk/lendloop/actions/workflows/ci.yml/badge.svg" alt="lendloop ci"></a>
+</p>
+
+I build **local-first AI control planes**, **enforced domain boundaries**, and **security-by-construction backends** — favoring deterministic state, database-enforced invariants, and automated verification over black-box abstractions and shallow demos. Every claim in my repos is backed by something clickable: a CI run, an integration test, an ADR.
 
 ## Selected Systems
 
 | System | Scope &amp; Architecture | Stack | Artifacts | Stage |
 | --- | --- | --- | --- | --- |
-| **[synapse-OS](https://github.com/mntk/synapse-OS)** | Personal intelligence &amp; bounded AI agent control plane — local-first, model-agnostic blueprint with scoped capability grants and audit provenance | Rust (Tokio, Axum, SQLx), SQLite / PostgreSQL | [Architecture](https://github.com/mntk/synapse-OS/blob/main/docs/ARCHITECTURE.md) · [Security](https://github.com/mntk/synapse-OS/blob/main/SECURITY.md) | Architecture &amp; Blueprint |
-| **[slotforge](https://github.com/mntk/slotforge)** | Multi-tenant resource &amp; appointment booking platform — enforced Modular Monolith (`dependency-cruiser`), PostgreSQL 16 `FORCE RLS` + GiST exclusion, Async Outbox, OpenTelemetry, STRIDE &amp; ADRs | TypeScript, Fastify, React, PostgreSQL 16 | [C4 &amp; STRIDE](https://github.com/mntk/slotforge/blob/main/docs/architecture/security-threat-model.md) · [6 ADRs](https://github.com/mntk/slotforge/tree/main/docs/adr) | Architecture Showcase |
-| **[lendloop](https://github.com/mntk/lendloop)** | Neighborhood tool-lending board — server-enforced Convex RBAC, public data minimization, bidirectional HMAC-SHA256 n8n automations with replay protection &amp; idempotency | Next.js 15, TypeScript, Clerk, Convex, n8n | [Security Model](https://github.com/mntk/lendloop/blob/main/SECURITY.md) · [n8n Workflows](https://github.com/mntk/lendloop/tree/main/n8n/workflows) | Complete App |
+| **[synapse-OS](https://github.com/mntk/synapse-OS)** | Personal intelligence &amp; bounded AI agent control plane — local-first, model-agnostic. Deny-by-default capability grants, deterministic human-gated task FSM, SHA-256 hash-chained audit log | Rust (Tokio, Axum, SQLx), SQLite / PostgreSQL | [Architecture](https://github.com/mntk/synapse-OS/blob/main/docs/ARCHITECTURE.md) · [Security](https://github.com/mntk/synapse-OS/blob/main/SECURITY.md) | `v0.1.0` — Architecture + executable M1 runtime slice |
+| **[slotforge](https://github.com/mntk/slotforge)** | Multi-tenant resource &amp; appointment booking platform — enforced Modular Monolith (`dependency-cruiser`), PostgreSQL 16 `FORCE RLS` + GiST exclusion, Async Outbox, OpenTelemetry, STRIDE &amp; ADRs | TypeScript, Fastify, React, PostgreSQL 16 | [C4 &amp; STRIDE](https://github.com/mntk/slotforge/blob/main/docs/architecture/security-threat-model.md) · [6 ADRs](https://github.com/mntk/slotforge/tree/main/docs/adr) | `v0.1.0` — Architecture showcase with integration proofs |
+| **[lendloop](https://github.com/mntk/lendloop)** | Neighborhood tool-lending board — server-enforced Convex RBAC, public data minimization, bidirectional HMAC-SHA256 n8n automations with replay protection &amp; idempotency | Next.js 15, TypeScript, Clerk, Convex, n8n | [Security Model](https://github.com/mntk/lendloop/blob/main/SECURITY.md) · [n8n Workflows](https://github.com/mntk/lendloop/tree/main/n8n/workflows) | `v0.1.0` — Complete app |
 
 ## Operating Principles
 
@@ -30,5 +36,13 @@ I build **local-first AI control planes**, **enforced domain boundaries**, and *
 | Layer | Technologies |
 | --- | --- |
 | **Languages** | Rust, TypeScript, Python, SQL |
-| **Data &amp; Backend** | PostgreSQL 16 (RLS, GiST, Outbox), SQLite, Fastify, Convex, Docker, OpenTelemetry |
+| **Data &amp; Backend** | PostgreSQL 16 (RLS, GiST, Outbox), SQLite, Fastify, Convex, Axum, Docker, OpenTelemetry |
 | **Frontend &amp; Automation** | React, Next.js (App Router), Vite, n8n, CI Fitness Testing |
+
+## Now
+
+Currently deepening **synapse-OS**: the M1 Rust runtime slice (grants, task state machine, audit chain) is landed and green in CI — next up is the CLI surface and durable job leases (M1→M2 gates in the [roadmap](https://github.com/mntk/synapse-OS/blob/main/docs/ROADMAP.md)).
+
+## Contact
+
+Open an issue on any of the repos above, or start a discussion on **[mntk/mntk](https://github.com/mntk/mntk/issues)** — open to systems-architecture conversations and review feedback.
