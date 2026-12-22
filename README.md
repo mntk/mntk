@@ -49,4 +49,4 @@ Currently deepening **synapse-OS**: the M1 Rust runtime slice (grants, task stat
 
 ## Contact
 
-Open an issue on any of the repos above, or open an issue on **[mntk/mntk](https://github.com/mntk/mntk/issues)** — open to systems-architecture conversations and review feedback.
+**Ivan Turcinov** · [LinkedIn](https://www.linkedin.com/in/ivan-turcinov-303-acid/) — open to opportunities in AI systems, backend/full-stack engineering, and technical collaboration. For repository-specific technical feedback, open an issue in the relevant project.
